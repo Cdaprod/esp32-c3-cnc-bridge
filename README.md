@@ -17,6 +17,10 @@ The UART bridge is protocol-agnostic: serial data can be exchanged between the c
 
 ---
 
+## Doesbot mechanical enclosure
+
+The mechanical enclosure is maintained separately at [Cdaprod/doesbot-cnc-enclosure](https://github.com/Cdaprod/doesbot-cnc-enclosure). This repository also contains a V010 ESP32-S3 UART daughterboard enclosure fit-test; that board is a separate subproject and is not the main CNC controller enclosure.
+
 ## Table of Contents
 
 - [Features](#features)
